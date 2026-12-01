@@ -67,10 +67,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1598,
+                "open_issues": 1602,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202312,
+                "stars": 202920,
                 "topics": [
                   "agent-skills"
                 ]
@@ -90,10 +90,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1598,
+                "open_issues": 1602,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202312,
+                "stars": 202920,
                 "topics": [
                   "agent-skills"
                 ]
@@ -113,10 +113,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1598,
+                "open_issues": 1602,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202312,
+                "stars": 202920,
                 "topics": [
                   "agent-skills"
                 ]
@@ -136,10 +136,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1598,
+                "open_issues": 1602,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202312,
+                "stars": 202920,
                 "topics": [
                   "agent-skills"
                 ]
@@ -162,7 +162,7 @@
                 "open_issues": 3,
                 "owner": "smerchek",
                 "repo": "claude-epub-skill",
-                "stars": 173,
+                "stars": 174,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:29.711Z"
@@ -190,7 +190,7 @@
                 "open_issues": 378,
                 "owner": "obra",
                 "repo": "superpowers",
-                "stars": 329847,
+                "stars": 331065,
                 "topics": [
                   "ai",
                   "brainstorming",
@@ -220,7 +220,7 @@
                 "open_issues": 378,
                 "owner": "obra",
                 "repo": "superpowers",
-                "stars": 329847,
+                "stars": 331065,
                 "topics": [
                   "ai",
                   "brainstorming",
@@ -250,7 +250,7 @@
                 "open_issues": 378,
                 "owner": "obra",
                 "repo": "superpowers",
-                "stars": 329847,
+                "stars": 331065,
                 "topics": [
                   "ai",
                   "brainstorming",
@@ -277,10 +277,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1598,
+                "open_issues": 1602,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202312,
+                "stars": 202920,
                 "topics": [
                   "agent-skills"
                 ]
@@ -300,10 +300,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T11:31:40Z",
-                "open_issues": 59,
+                "open_issues": 58,
                 "owner": "yusufkaraaslan",
                 "repo": "Skill_Seekers",
-                "stars": 15389,
+                "stars": 15399,
                 "topics": [
                   "ai-tools",
                   "ast-parser",
@@ -343,7 +343,7 @@
                 "open_issues": 10,
                 "owner": "lackeyjb",
                 "repo": "playwright-skill",
-                "stars": 3335,
+                "stars": 3336,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -375,7 +375,7 @@
                 "open_issues": 22,
                 "owner": "conorluddy",
                 "repo": "ios-simulator-skill",
-                "stars": 1344,
+                "stars": 1345,
                 "topics": [
                   "agent",
                   "ai-agents",
@@ -706,7 +706,7 @@
                 "open_issues": 378,
                 "owner": "obra",
                 "repo": "superpowers",
-                "stars": 329847,
+                "stars": 331065,
                 "topics": [
                   "ai",
                   "brainstorming",
@@ -759,7 +759,7 @@
                 "open_issues": 5,
                 "owner": "sanjay3290",
                 "repo": "ai-skills",
-                "stars": 462,
+                "stars": 463,
                 "topics": [
                   "agent-skills",
                   "ai-skills",
@@ -844,7 +844,7 @@
                 "open_issues": 378,
                 "owner": "obra",
                 "repo": "superpowers",
-                "stars": 329847,
+                "stars": 331065,
                 "topics": [
                   "ai",
                   "brainstorming",
@@ -874,7 +874,7 @@
                 "open_issues": 0,
                 "owner": "PleasePrompto",
                 "repo": "notebooklm-skill",
-                "stars": 7804,
+                "stars": 7805,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:38:29.711Z"
@@ -916,7 +916,7 @@
                 "open_issues": 1,
                 "owner": "emaynard",
                 "repo": "claude-family-history-research-skill",
-                "stars": 140,
+                "stars": 143,
                 "topics": [
                   "claude",
                   "family-history",
@@ -969,7 +969,7 @@
                 "open_issues": 5,
                 "owner": "sanjay3290",
                 "repo": "ai-skills",
-                "stars": 462,
+                "stars": 463,
                 "topics": [
                   "agent-skills",
                   "ai-skills",
@@ -1064,10 +1064,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-25T06:09:24Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "mhattingpete",
                 "repo": "claude-skills-marketplace",
-                "stars": 697,
+                "stars": 698,
                 "topics": [
                   "ai-agents",
                   "ai-tools",
@@ -1095,10 +1095,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-25T06:09:24Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "mhattingpete",
                 "repo": "claude-skills-marketplace",
-                "stars": 697,
+                "stars": 698,
                 "topics": [
                   "ai-agents",
                   "ai-tools",
@@ -1126,10 +1126,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-25T06:09:24Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "mhattingpete",
                 "repo": "claude-skills-marketplace",
-                "stars": 697,
+                "stars": 698,
                 "topics": [
                   "ai-agents",
                   "ai-tools",
@@ -1164,10 +1164,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-25T06:09:24Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "mhattingpete",
                 "repo": "claude-skills-marketplace",
-                "stars": 697,
+                "stars": 698,
                 "topics": [
                   "ai-agents",
                   "ai-tools",
@@ -1195,10 +1195,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-25T06:09:24Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "mhattingpete",
                 "repo": "claude-skills-marketplace",
-                "stars": 697,
+                "stars": 698,
                 "topics": [
                   "ai-agents",
                   "ai-tools",
@@ -1226,10 +1226,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-25T06:09:24Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "mhattingpete",
                 "repo": "claude-skills-marketplace",
-                "stars": 697,
+                "stars": 698,
                 "topics": [
                   "ai-agents",
                   "ai-tools",
@@ -1267,7 +1267,7 @@
                 "open_issues": 3,
                 "owner": "Infrasity-Labs",
                 "repo": "dev-gtm-claude-skills",
-                "stars": 193,
+                "stars": 197,
                 "topics": [
                   "ai-citation",
                   "ai-visibility",
@@ -1290,7 +1290,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:49:43.354Z",
+    "last_updated": "2026-12-01T07:12:03.650Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents",
@@ -1299,10 +1299,10 @@
       "language": "Python",
       "license": null,
       "last_commit": "2026-07-14T09:53:56Z",
-      "open_issues": 246,
+      "open_issues": 250,
       "owner": "Prat011",
       "repo": "awesome-llm-skills",
-      "stars": 1888,
+      "stars": 1891,
       "topics": [
         "anthropic",
         "awesome-list",
